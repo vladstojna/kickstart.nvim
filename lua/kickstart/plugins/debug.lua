@@ -25,7 +25,6 @@ return {
   'mfussenegger/nvim-dap',
   -- NOTE: And you can specify dependencies as well
   dependencies = {
-    { 'theHamsta/nvim-dap-virtual-text', opts = {} },
     'nvim-telescope/telescope-dap.nvim',
 
     {

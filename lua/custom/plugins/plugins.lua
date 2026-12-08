@@ -18,7 +18,7 @@ vim.pack.add(plugins)
 vim.pack.add { gh 'mks-h/treesitter-autoinstall.nvim' }
 require('treesitter-autoinstall').setup()
 
-vim.pack.add { gh 'sindrets/diffview.nvim' }
+vim.pack.add { gh 'dlyongemallo/diffview-plus.nvim' }
 require('diffview').setup {
   hooks = {
     diff_buf_read = function(_) vim.opt_local.wrap = false end,
@@ -208,10 +208,6 @@ require('neogit').setup {
 vim.keymap.set('n', '<leader>gs', '<cmd>Neogit<cr>', { desc = 'Neogit: status' })
 vim.keymap.set('n', '<leader>gc', '<cmd>Neogit commit<cr>', { desc = 'Neogit: commit popup' })
 vim.keymap.set('n', '<leader>gd', '<cmd>Neogit diff<cr>', { desc = 'Neogit: diff' })
-
-vim.pack.add { gh 'akinsho/git-conflict.nvim' }
----@diagnostic disable-next-line: missing-fields
-require('git-conflict').setup { disable_diagnostics = true }
 
 vim.pack.add { gh 'AckslD/nvim-neoclip.lua' }
 require('neoclip').setup()

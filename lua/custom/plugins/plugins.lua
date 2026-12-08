@@ -109,18 +109,6 @@ vim.pack.add { gh 'danymat/neogen' }
 require('neogen').setup()
 vim.keymap.set('n', '<leader>ng', function() require('neogen').generate { type = 'any' } end, { desc = '[N]eogen [G]enerate' })
 
-vim.pack.add { gh 'j-hui/fidget.nvim' }
-require('fidget').setup {
-  progress = {
-    suppress_on_insert = true,
-  },
-  notification = {
-    window = {
-      winblend = 0,
-    },
-  },
-}
-
 vim.pack.add { gh 'stevearc/oil.nvim' }
 require('oil').setup {
   delete_to_trash = true,

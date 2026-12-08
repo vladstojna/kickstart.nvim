@@ -665,7 +665,16 @@ do
 
   -- Useful status updates for LSP.
   vim.pack.add { gh 'j-hui/fidget.nvim' }
-  require('fidget').setup {}
+  require('fidget').setup {
+    progress = {
+      suppress_on_insert = true,
+    },
+    notification = {
+      window = {
+        winblend = 0,
+      },
+    },
+  }
 
   --  This function gets run when an LSP attaches to a particular buffer.
   --    That is to say, every time a new file is opened that is associated with

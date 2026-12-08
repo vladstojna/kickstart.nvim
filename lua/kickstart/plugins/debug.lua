@@ -169,9 +169,9 @@ local function set_termination_events(id, action)
   dap.listeners.before.disconnect[id] = action
 end
 
-dap.listeners.after.event_initialized['dapui_config'] = require('custom.dap.ui.tab').open
-dap.listeners.after.event_initialized['store_config'] = require('custom.dap.run_last').save_config
-dap.listeners.after.event_initialized['custom_dap_util'] = require('custom.dap.util').set_keymaps
+dap.listeners.after.event_initialized['dapui_config'] = function(_, _) require('custom.dap.ui.tab').open() end
+dap.listeners.after.event_initialized['store_config'] = function(session, _) require('custom.dap.run_last').save_config(session) end
+dap.listeners.after.event_initialized['custom_dap_util'] = function(_, _) require('custom.dap.util').set_keymaps() end
 
 set_termination_events('dapui_config', function() require('custom.dap.ui.tab').close(false, false) end)
 

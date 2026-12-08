@@ -62,6 +62,7 @@ require('dap-view').setup {
     },
   },
 }
+require('dap-disasm').setup {}
 
 vim.api.nvim_create_autocmd({ 'FileType' }, {
   pattern = { 'dap-view', 'dap-repl', 'dap-disassembly' }, -- dap-repl is set by `nvim-dap`

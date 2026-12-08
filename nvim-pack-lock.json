@@ -5,10 +5,6 @@
       "src": "https://github.com/L3MON4D3/LuaSnip",
       "version": "2.0.0 - 3.0.0"
     },
-    "ansible-vim": {
-      "rev": "6c42a448e30bc48ae98792bce38970148b0e3c9d",
-      "src": "https://github.com/pearofducks/ansible-vim"
-    },
     "auto-session": {
       "rev": "02a5588f677970a9bc784115c62bef9e5855499b",
       "src": "https://github.com/rmagatti/auto-session"
@@ -126,6 +122,10 @@
     "nui.nvim": {
       "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
       "src": "https://github.com/MunifTanjim/nui.nvim"
+    },
+    "nvim-ansible": {
+      "rev": "8bd3df762669ea31bc81d66f1afb1420cbaa939b",
+      "src": "https://codeberg.org/mfussenegger/nvim-ansible.git"
     },
     "nvim-coverage": {
       "rev": "a939e425e363319d952a6c35fb3f38b34041ded2",

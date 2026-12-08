@@ -11,7 +11,7 @@ local plugins = {
   gh 'rhysd/git-messenger.vim',
   gh 'lambdalisue/suda.vim',
   gh 'stevearc/dressing.nvim',
-  gh 'pearofducks/ansible-vim',
+  'https://codeberg.org/mfussenegger/nvim-ansible.git',
 }
 vim.pack.add(plugins)
 
